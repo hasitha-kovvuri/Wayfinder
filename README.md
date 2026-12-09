@@ -12,12 +12,12 @@ It helps travelers plan a trip around what matters to them, then adapt the remai
 
 ## What it does
 
-- "Builds a trip plan" from an origin and destination, trip length, date, travel style, preferred transport, priorities, and interests.
-- "Compares travel options" using factors such as price, timing, and reliability.
-- "Supports journey tracking" and disruption detection.
-- "Helps recover from disruptions" by assessing their impact and suggesting alternatives for the remaining journey.
-- "Keeps the traveler in control" with multiple options and explainable recommendations.
-- "Prioritizes places and activities" according to the traveler's selected interests and trip constraints.
+- **Builds a trip plan** from an origin and destination, trip length, date, travel style, preferred transport, priorities, and interests.
+- **Compares travel options** using factors such as price, timing, and reliability.
+- **Supports journey tracking** and disruption detection.
+- **Helps recover from disruptions** by assessing their impact and suggesting alternatives for the remaining journey.
+- **Keeps the traveler in control** with multiple options and explainable recommendations.
+- **Prioritizes places and activities** according to the traveler's selected interests and trip constraints.
 
 ## Why WayFinder
 
@@ -49,10 +49,10 @@ The prototype is designed to handle unavailable or delayed transport data with v
 
 ## About
 
-- Team:Novyrix
-- Event:Smart India Hackathon 2026
-- Problem statement:SIH26202 — Student Innovation
-- Theme:Travel & Tourism
-- Category:Software
+- **Team**:Novyrix
+- **Event**:Smart India Hackathon 2026
+- **Problem statement**:SIH26202 — Student Innovation
+- **Theme**:Travel & Tourism
+- **Category**:Software
 
 *WayFinder is a prototype. Transport coverage, live data availability, and recovery suggestions may vary.*
